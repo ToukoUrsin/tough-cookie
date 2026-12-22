@@ -416,14 +416,14 @@ export default [
   {
     test: 'CHROMIUM0016',
     received: [
-      'foo="zohNumRKgI0oxyhSsV3Z7D"  ; expires=Sun, 18-Apr-2027 21:06:29 GMT ; path=/  ;  ',
+      `foo="zohNumRKgI0oxyhSsV3Z7D"  ; expires=${new Date(Date.now() + 86400000).toUTCString()} ; path=/  ;  `,
     ],
     sent: [{ name: 'foo', value: '"zohNumRKgI0oxyhSsV3Z7D"' }],
   },
   {
     test: 'CHROMIUM0017',
     received: [
-      'foo=zohNumRKgI0oxyhSsV3Z7D  ; expires=Sun, 18-Apr-2027 21:06:29 GMT ; path=/  ;  ',
+      `foo=zohNumRKgI0oxyhSsV3Z7D  ; expires=${new Date(Date.now() + 86400000).toUTCString()} ; path=/  ;  `,
     ],
     sent: [{ name: 'foo', value: 'zohNumRKgI0oxyhSsV3Z7D' }],
   },

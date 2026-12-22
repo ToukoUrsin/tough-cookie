@@ -52,7 +52,10 @@ describe('IETF http state tests', () => {
         jar.setCookieSync(cookieStr, sentFrom, { ignoreError: true })
       })
 
-      const actual = jar.getCookiesSync(sentTo, { sort: true }) as Array<{
+      const actual = jar.getCookiesSync(sentTo, {
+        sort: true,
+        now: new Date(),
+      }) as Array<{
         key: string
         value: string
       }>
